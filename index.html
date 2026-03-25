@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StackCompare — Honest SaaS Comparisons</title>
+  <meta name="description" content="Compare SaaS tools side-by-side with real data. Pricing, features, ratings — no fluff.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; color: #1a1a2e; background: #fafbfc; }
+    header { background: #1a1a2e; color: #fff; padding: 2rem; text-align: center; }
+    header h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+    header p { font-size: 1.2rem; opacity: 0.8; }
+    .grid { max-width: 1200px; margin: 2rem auto; padding: 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 1.5rem; }
+    .card { background: #fff; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.08); transition: transform 0.2s; }
+    .card:hover { transform: translateY(-2px); box-shadow: 0 4px 16px rgba(0,0,0,0.12); }
+    .card h2 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+    .card h2 a { color: #1a1a2e; text-decoration: none; }
+    .card h2 a:hover { color: #4361ee; }
+    .card .meta { color: #666; font-size: 0.9rem; }
+    footer { text-align: center; padding: 2rem; color: #999; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>StackCompare</h1>
+    <p>Honest SaaS comparisons backed by real data</p>
+  </header>
+  <div class="grid" id="pages">
+    <div class="card">
+      <h2><a href="compare/calcom-vs-acuity.html">Calcom vs Acuity</a></h2>
+      <p class="meta">Detailed comparison with pricing, features & ratings</p>
+    </div>
+    <div class="card">
+      <h2><a href="compare/n8n-vs-bardeen.html">N8N vs Bardeen</a></h2>
+      <p class="meta">Detailed comparison with pricing, features & ratings</p>
+    </div>
+    <div class="card">
+      <h2><a href="compare/parabola-vs-bardeen.html">Parabola vs Bardeen</a></h2>
+      <p class="meta">Detailed comparison with pricing, features & ratings</p>
+    </div>
+  </div>
+  <footer>
+    <p>StackCompare — Independent SaaS reviews and comparisons</p>
+  </footer>
+</body>
+</html>
